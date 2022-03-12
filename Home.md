@@ -1,1 +1,1 @@
-Welcome to the potential-octo-couscous wiki!
+[Wiki](https://github.com/benthere914/potential-octo-couscous/wiki/MVP-Feature-List)
