@@ -40,4 +40,7 @@
 * Logged in managers can reject orders
 * Logged in managers can update the progress of an accepted order
 * Logged in managers can cancel an order
+# Search 
+* Logged in users can search for previous orders
+* Logged in users can search for locations
 
